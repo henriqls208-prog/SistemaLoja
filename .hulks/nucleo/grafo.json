@@ -1,0 +1,170 @@
+{
+  "arestas": [
+    {
+      "destino": "modelos\\produto.py",
+      "origem": "banco\\produtos_db.py"
+    },
+    {
+      "destino": "painel.py",
+      "origem": "editor.py"
+    },
+    {
+      "destino": "servicos\\vendas.py",
+      "origem": "interface\\painel_admin.py"
+    },
+    {
+      "destino": "servicos\\vendas.py",
+      "origem": "interface\\tela_produtos.py"
+    },
+    {
+      "destino": "servicos\\vendas.py",
+      "origem": "interface\\tela_vendas.py"
+    },
+    {
+      "destino": "banco\\produtos_db.py",
+      "origem": "main.py"
+    },
+    {
+      "destino": "interface\\tela_vendas.py",
+      "origem": "main.py"
+    },
+    {
+      "destino": "modelos\\produto.py",
+      "origem": "main.py"
+    },
+    {
+      "destino": "editor.py",
+      "origem": "painel.py"
+    },
+    {
+      "destino": "banco\\produtos_db.py",
+      "origem": "servicos\\estoque.py"
+    },
+    {
+      "destino": "servicos\\vendas.py",
+      "origem": "servicos\\relatorios.py"
+    },
+    {
+      "destino": "banco\\produtos_db.py",
+      "origem": "servicos\\vendas.py"
+    },
+    {
+      "destino": "modelos\\produto.py",
+      "origem": "servicos\\vendas.py"
+    }
+  ],
+  "nos": [
+    {
+      "funcoes": 1,
+      "id": "banco\\conexao.py",
+      "label": "conexao.py",
+      "linhas": 4,
+      "pasta": "banco"
+    },
+    {
+      "funcoes": 3,
+      "id": "banco\\produtos_db.py",
+      "label": "produtos_db.py",
+      "linhas": 25,
+      "pasta": "banco"
+    },
+    {
+      "funcoes": 1,
+      "id": "editor.py",
+      "label": "editor.py",
+      "linhas": 4,
+      "pasta": "."
+    },
+    {
+      "funcoes": 0,
+      "id": "interface\\painel_admin.py",
+      "label": "painel_admin.py",
+      "linhas": 5,
+      "pasta": "interface"
+    },
+    {
+      "funcoes": 0,
+      "id": "interface\\tela_produtos.py",
+      "label": "tela_produtos.py",
+      "linhas": 5,
+      "pasta": "interface"
+    },
+    {
+      "funcoes": 0,
+      "id": "interface\\tela_vendas.py",
+      "label": "tela_vendas.py",
+      "linhas": 5,
+      "pasta": "interface"
+    },
+    {
+      "funcoes": 1,
+      "id": "main.py",
+      "label": "main.py",
+      "linhas": 51,
+      "pasta": "."
+    },
+    {
+      "funcoes": 0,
+      "id": "modelos\\cliente.py",
+      "label": "cliente.py",
+      "linhas": 3,
+      "pasta": "modelos"
+    },
+    {
+      "funcoes": 0,
+      "id": "modelos\\produto.py",
+      "label": "produto.py",
+      "linhas": 4,
+      "pasta": "modelos"
+    },
+    {
+      "funcoes": 1,
+      "id": "painel.py",
+      "label": "painel.py",
+      "linhas": 4,
+      "pasta": "."
+    },
+    {
+      "funcoes": 10,
+      "id": "servicos\\arquivo_gigante.py",
+      "label": "arquivo_gigante.py",
+      "linhas": 10,
+      "pasta": "servicos"
+    },
+    {
+      "funcoes": 1,
+      "id": "servicos\\estoque.py",
+      "label": "estoque.py",
+      "linhas": 4,
+      "pasta": "servicos"
+    },
+    {
+      "funcoes": 1,
+      "id": "servicos\\relatorios.py",
+      "label": "relatorios.py",
+      "linhas": 4,
+      "pasta": "servicos"
+    },
+    {
+      "funcoes": 4,
+      "id": "servicos\\vendas.py",
+      "label": "vendas.py",
+      "linhas": 15,
+      "pasta": "servicos"
+    },
+    {
+      "funcoes": 1,
+      "id": "util\\logger.py",
+      "label": "logger.py",
+      "linhas": 2,
+      "pasta": "util"
+    },
+    {
+      "funcoes": 2,
+      "id": "util\\velho.py",
+      "label": "velho.py",
+      "linhas": 5,
+      "pasta": "util"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "data": "11/06 20:08",
+    "acao": "criou",
+    "arquivo": "main.py",
+    "descricao": "arquivo principal do sistema."
+  },
+  {
+    "data": "11/06 20:08",
+    "acao": "criou",
+    "arquivo": "banco/conexao.py",
+    "descricao": "gerencia a conexão com o banco de dados."
+  },
+  {
+    "data": "11/06 20:08",
+    "acao": "criou",
+    "arquivo": "banco/produtos_db.py",
+    "descricao": "manipula dados de produtos no banco."
+  },
+  {
+    "data": "11/06 20:08",
+    "acao": "criou",
+    "arquivo": "modelos/produto.py",
+    "descricao": "define a classe Produto."
+  },
+  {
+    "data": "11/06 20:08",
+    "acao": "criou",
+    "arquivo": "modelos/cliente.py",
+    "descricao": "define a classe Cliente."
+  },
+  {
+    "data": "11/06 20:08",
+    "acao": "criou",
+    "arquivo": "servicos/estoque.py",
+    "descricao": "consulta o estoque de produtos."
+  },
+  {
+    "data": "11/06 20:08",
+    "acao": "criou",
+    "arquivo": "servicos/vendas.py",
+    "descricao": "gerencia vendas e descontos."
+  },
+  {
+    "data": "11/06 20:08",
+    "acao": "criou",
+    "arquivo": "servicos/relatorios.py",
+    "descricao": "gera relatórios de vendas."
+  },
+  {
+    "data": "11/06 20:08",
+    "acao": "criou",
+    "arquivo": "interface/tela_produtos.py",
+    "descricao": "interface para produtos."
+  },
+  {
+    "data": "11/06 20:08",
+    "acao": "criou",
+    "arquivo": "interface/tela_vendas.py",
+    "descricao": "interface para vendas."
+  },
+  {
+    "data": "11/06 20:08",
+    "acao": "criou",
+    "arquivo": "interface/painel_admin.py",
+    "descricao": "painel administrativo para relatórios."
+  },
+  {
+    "data": "11/06 20:08",
+    "acao": "criou",
+    "arquivo": "util/logger.py",
+    "descricao": "função para log de mensagens."
+  },
+  {
+    "data": "11/06 20:08",
+    "acao": "criou",
+    "arquivo": "util/velho.py",
+    "descricao": "funções antigas (placeholder)."
+  },
+  {
+    "data": "11/06 20:08",
+    "acao": "criou",
+    "arquivo": "editor.py",
+    "descricao": "arquivo para edição de painel."
+  },
+  {
+    "data": "11/06 20:08",
+    "acao": "criou",
+    "arquivo": "painel.py",
+    "descricao": "arquivo para atualizar o painel."
+  },
+  {
+    "data": "11/06 20:08",
+    "acao": "criou",
+    "arquivo": "servicos/arquivo_gigante.py",
+    "descricao": "arquivo para testar alerta de arquivo gigante."
+  },
+  {
+    "data": "11/06 21:03",
+    "acao": "modificou",
+    "arquivo": "banco/produtos_db.py",
+    "descricao": "adicionada criação da tabela 'produtos' antes de listar ou salvar."
+  }
+]

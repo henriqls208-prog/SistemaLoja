@@ -1,0 +1,332 @@
+{
+  "banco\\conexao.py": {
+    "chamadas": [],
+    "classes": [],
+    "funcoes": [
+      {
+        "descricao": "Sem descrição",
+        "linhas": 2,
+        "nome": "conectar"
+      }
+    ],
+    "imports": [
+      "sqlite3"
+    ],
+    "linhas": 4
+  },
+  "banco\\produtos_db.py": {
+    "chamadas": [
+      "Produto",
+      "conectar",
+      "criar_tabela_produtos"
+    ],
+    "classes": [],
+    "funcoes": [
+      {
+        "descricao": "Sem descrição",
+        "linhas": 6,
+        "nome": "criar_tabela_produtos"
+      },
+      {
+        "descricao": "Sem descrição",
+        "linhas": 8,
+        "nome": "listar_produtos"
+      },
+      {
+        "descricao": "Sem descrição",
+        "linhas": 6,
+        "nome": "salvar_produto"
+      }
+    ],
+    "imports": [
+      "banco",
+      "modelos"
+    ],
+    "linhas": 25
+  },
+  "editor.py": {
+    "chamadas": [
+      "atualizar_painel"
+    ],
+    "classes": [],
+    "funcoes": [
+      {
+        "descricao": "Sem descrição",
+        "linhas": 2,
+        "nome": "editar"
+      }
+    ],
+    "imports": [
+      "painel"
+    ],
+    "linhas": 4
+  },
+  "interface\\painel_admin.py": {
+    "chamadas": [
+      "gerar_relatorio"
+    ],
+    "classes": [
+      {
+        "descricao": "Sem descrição",
+        "nome": "PainelAdmin"
+      }
+    ],
+    "funcoes": [],
+    "imports": [
+      "servicos"
+    ],
+    "linhas": 5
+  },
+  "interface\\tela_produtos.py": {
+    "chamadas": [
+      "consultar_estoque"
+    ],
+    "classes": [
+      {
+        "descricao": "Sem descrição",
+        "nome": "TelaProdutos"
+      }
+    ],
+    "funcoes": [],
+    "imports": [
+      "servicos"
+    ],
+    "linhas": 5
+  },
+  "interface\\tela_vendas.py": {
+    "chamadas": [],
+    "classes": [
+      {
+        "descricao": "Sem descrição",
+        "nome": "TelaVendas"
+      }
+    ],
+    "funcoes": [],
+    "imports": [
+      "servicos"
+    ],
+    "linhas": 5
+  },
+  "main.py": {
+    "chamadas": [
+      "Cliente",
+      "Produto",
+      "TelaProdutos",
+      "TelaVendas",
+      "float",
+      "iniciar",
+      "input",
+      "print",
+      "salvar_produto"
+    ],
+    "classes": [],
+    "funcoes": [
+      {
+        "descricao": "Sem descrição",
+        "linhas": 42,
+        "nome": "iniciar"
+      }
+    ],
+    "imports": [
+      "banco",
+      "interface",
+      "modelos"
+    ],
+    "linhas": 51
+  },
+  "modelos\\cliente.py": {
+    "chamadas": [],
+    "classes": [
+      {
+        "descricao": "Sem descrição",
+        "nome": "Cliente"
+      }
+    ],
+    "funcoes": [],
+    "imports": [],
+    "linhas": 3
+  },
+  "modelos\\produto.py": {
+    "chamadas": [],
+    "classes": [
+      {
+        "descricao": "Sem descrição",
+        "nome": "Produto"
+      }
+    ],
+    "funcoes": [],
+    "imports": [],
+    "linhas": 4
+  },
+  "painel.py": {
+    "chamadas": [],
+    "classes": [],
+    "funcoes": [
+      {
+        "descricao": "Sem descrição",
+        "linhas": 2,
+        "nome": "atualizar_painel"
+      }
+    ],
+    "imports": [
+      "editor"
+    ],
+    "linhas": 4
+  },
+  "servicos\\arquivo_gigante.py": {
+    "chamadas": [],
+    "classes": [],
+    "funcoes": [
+      {
+        "descricao": "Sem descrição",
+        "linhas": 1,
+        "nome": "funcao_0001"
+      },
+      {
+        "descricao": "Sem descrição",
+        "linhas": 1,
+        "nome": "funcao_0002"
+      },
+      {
+        "descricao": "Sem descrição",
+        "linhas": 1,
+        "nome": "funcao_0003"
+      },
+      {
+        "descricao": "Sem descrição",
+        "linhas": 1,
+        "nome": "funcao_0004"
+      },
+      {
+        "descricao": "Sem descrição",
+        "linhas": 1,
+        "nome": "funcao_0005"
+      },
+      {
+        "descricao": "Sem descrição",
+        "linhas": 1,
+        "nome": "funcao_0006"
+      },
+      {
+        "descricao": "Sem descrição",
+        "linhas": 1,
+        "nome": "funcao_0007"
+      },
+      {
+        "descricao": "Sem descrição",
+        "linhas": 1,
+        "nome": "funcao_0008"
+      },
+      {
+        "descricao": "Sem descrição",
+        "linhas": 1,
+        "nome": "funcao_0009"
+      },
+      {
+        "descricao": "Sem descrição",
+        "linhas": 1,
+        "nome": "funcao_0010"
+      }
+    ],
+    "imports": [],
+    "linhas": 10
+  },
+  "servicos\\estoque.py": {
+    "chamadas": [
+      "listar_produtos"
+    ],
+    "classes": [],
+    "funcoes": [
+      {
+        "descricao": "Sem descrição",
+        "linhas": 2,
+        "nome": "consultar_estoque"
+      }
+    ],
+    "imports": [
+      "banco"
+    ],
+    "linhas": 4
+  },
+  "servicos\\relatorios.py": {
+    "chamadas": [
+      "gerar_historico"
+    ],
+    "classes": [],
+    "funcoes": [
+      {
+        "descricao": "Sem descrição",
+        "linhas": 2,
+        "nome": "gerar_relatorio"
+      }
+    ],
+    "imports": [
+      "servicos"
+    ],
+    "linhas": 4
+  },
+  "servicos\\vendas.py": {
+    "chamadas": [],
+    "classes": [],
+    "funcoes": [
+      {
+        "descricao": "Sem descrição",
+        "linhas": 2,
+        "nome": "registrar_venda"
+      },
+      {
+        "descricao": "Sem descrição",
+        "linhas": 2,
+        "nome": "calcular_desconto"
+      },
+      {
+        "descricao": "Sem descrição",
+        "linhas": 2,
+        "nome": "emitir_cupom"
+      },
+      {
+        "descricao": "Sem descrição",
+        "linhas": 2,
+        "nome": "gerar_historico"
+      }
+    ],
+    "imports": [
+      "banco",
+      "modelos"
+    ],
+    "linhas": 15
+  },
+  "util\\logger.py": {
+    "chamadas": [
+      "print"
+    ],
+    "classes": [],
+    "funcoes": [
+      {
+        "descricao": "Sem descrição",
+        "linhas": 2,
+        "nome": "log"
+      }
+    ],
+    "imports": [],
+    "linhas": 2
+  },
+  "util\\velho.py": {
+    "chamadas": [],
+    "classes": [],
+    "funcoes": [
+      {
+        "descricao": "Sem descrição",
+        "linhas": 2,
+        "nome": "funcao_antiga"
+      },
+      {
+        "descricao": "Sem descrição",
+        "linhas": 2,
+        "nome": "backup_antigo"
+      }
+    ],
+    "imports": [],
+    "linhas": 5
+  }
+}

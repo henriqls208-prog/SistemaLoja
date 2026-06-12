@@ -1,0 +1,38 @@
+{
+  ".": {
+    "arquivos": 3,
+    "classes": 0,
+    "funcoes": 3,
+    "linhas": 59
+  },
+  "banco": {
+    "arquivos": 2,
+    "classes": 0,
+    "funcoes": 4,
+    "linhas": 29
+  },
+  "interface": {
+    "arquivos": 3,
+    "classes": 3,
+    "funcoes": 0,
+    "linhas": 15
+  },
+  "modelos": {
+    "arquivos": 2,
+    "classes": 2,
+    "funcoes": 0,
+    "linhas": 7
+  },
+  "servicos": {
+    "arquivos": 4,
+    "classes": 0,
+    "funcoes": 16,
+    "linhas": 33
+  },
+  "util": {
+    "arquivos": 2,
+    "classes": 0,
+    "funcoes": 3,
+    "linhas": 7
+  }
+}

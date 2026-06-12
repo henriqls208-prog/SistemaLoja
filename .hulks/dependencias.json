@@ -1,0 +1,403 @@
+{
+  "editor.py": {
+    "linguagem": "python",
+    "linhas": 4,
+    "classes": [],
+    "funcoes": [
+      {
+        "nome": "editar",
+        "params": [],
+        "async": false,
+        "docstring": null
+      }
+    ],
+    "imports_locais": [
+      "painel"
+    ],
+    "imports_externos": [],
+    "erro_sintaxe": null
+  },
+  "main.py": {
+    "linguagem": "python",
+    "linhas": 51,
+    "classes": [],
+    "funcoes": [
+      {
+        "nome": "iniciar",
+        "params": [],
+        "async": false,
+        "docstring": null
+      }
+    ],
+    "imports_locais": [],
+    "imports_externos": [
+      "interface",
+      "banco",
+      "modelos"
+    ],
+    "erro_sintaxe": null
+  },
+  "painel.py": {
+    "linguagem": "python",
+    "linhas": 4,
+    "classes": [],
+    "funcoes": [
+      {
+        "nome": "atualizar_painel",
+        "params": [],
+        "async": false,
+        "docstring": null
+      }
+    ],
+    "imports_locais": [
+      "editor"
+    ],
+    "imports_externos": [],
+    "erro_sintaxe": null
+  },
+  "README.md": {
+    "linguagem": "md",
+    "linhas": 19,
+    "classes": [],
+    "funcoes": [],
+    "imports_locais": [],
+    "imports_externos": [],
+    "erro_sintaxe": null
+  },
+  "banco\\conexao.py": {
+    "linguagem": "python",
+    "linhas": 4,
+    "classes": [],
+    "funcoes": [
+      {
+        "nome": "conectar",
+        "params": [],
+        "async": false,
+        "docstring": null
+      }
+    ],
+    "imports_locais": [],
+    "imports_externos": [
+      "sqlite3"
+    ],
+    "erro_sintaxe": null
+  },
+  "banco\\produtos_db.py": {
+    "linguagem": "python",
+    "linhas": 25,
+    "classes": [],
+    "funcoes": [
+      {
+        "nome": "criar_tabela_produtos",
+        "params": [],
+        "async": false,
+        "docstring": null
+      },
+      {
+        "nome": "listar_produtos",
+        "params": [],
+        "async": false,
+        "docstring": null
+      },
+      {
+        "nome": "salvar_produto",
+        "params": [
+          "nome",
+          "preco"
+        ],
+        "async": false,
+        "docstring": null
+      }
+    ],
+    "imports_locais": [],
+    "imports_externos": [
+      "banco",
+      "modelos"
+    ],
+    "erro_sintaxe": null
+  },
+  "interface\\painel_admin.py": {
+    "linguagem": "python",
+    "linhas": 5,
+    "classes": [
+      {
+        "nome": "PainelAdmin",
+        "bases": [],
+        "metodos": [
+          "abrir"
+        ],
+        "docstring": null
+      }
+    ],
+    "funcoes": [],
+    "imports_locais": [],
+    "imports_externos": [
+      "servicos"
+    ],
+    "erro_sintaxe": null
+  },
+  "interface\\tela_produtos.py": {
+    "linguagem": "python",
+    "linhas": 5,
+    "classes": [
+      {
+        "nome": "TelaProdutos",
+        "bases": [],
+        "metodos": [
+          "carregar"
+        ],
+        "docstring": null
+      }
+    ],
+    "funcoes": [],
+    "imports_locais": [],
+    "imports_externos": [
+      "servicos"
+    ],
+    "erro_sintaxe": null
+  },
+  "interface\\tela_vendas.py": {
+    "linguagem": "python",
+    "linhas": 5,
+    "classes": [
+      {
+        "nome": "TelaVendas",
+        "bases": [],
+        "metodos": [
+          "vender"
+        ],
+        "docstring": null
+      }
+    ],
+    "funcoes": [],
+    "imports_locais": [],
+    "imports_externos": [
+      "servicos"
+    ],
+    "erro_sintaxe": null
+  },
+  "modelos\\cliente.py": {
+    "linguagem": "python",
+    "linhas": 3,
+    "classes": [
+      {
+        "nome": "Cliente",
+        "bases": [],
+        "metodos": [
+          "__init__"
+        ],
+        "docstring": null
+      }
+    ],
+    "funcoes": [],
+    "imports_locais": [],
+    "imports_externos": [],
+    "erro_sintaxe": null
+  },
+  "modelos\\produto.py": {
+    "linguagem": "python",
+    "linhas": 4,
+    "classes": [
+      {
+        "nome": "Produto",
+        "bases": [],
+        "metodos": [
+          "__init__"
+        ],
+        "docstring": null
+      }
+    ],
+    "funcoes": [],
+    "imports_locais": [],
+    "imports_externos": [],
+    "erro_sintaxe": null
+  },
+  "servicos\\arquivo_gigante.py": {
+    "linguagem": "python",
+    "linhas": 10,
+    "classes": [],
+    "funcoes": [
+      {
+        "nome": "funcao_0001",
+        "params": [],
+        "async": false,
+        "docstring": null
+      },
+      {
+        "nome": "funcao_0002",
+        "params": [],
+        "async": false,
+        "docstring": null
+      },
+      {
+        "nome": "funcao_0003",
+        "params": [],
+        "async": false,
+        "docstring": null
+      },
+      {
+        "nome": "funcao_0004",
+        "params": [],
+        "async": false,
+        "docstring": null
+      },
+      {
+        "nome": "funcao_0005",
+        "params": [],
+        "async": false,
+        "docstring": null
+      },
+      {
+        "nome": "funcao_0006",
+        "params": [],
+        "async": false,
+        "docstring": null
+      },
+      {
+        "nome": "funcao_0007",
+        "params": [],
+        "async": false,
+        "docstring": null
+      },
+      {
+        "nome": "funcao_0008",
+        "params": [],
+        "async": false,
+        "docstring": null
+      },
+      {
+        "nome": "funcao_0009",
+        "params": [],
+        "async": false,
+        "docstring": null
+      },
+      {
+        "nome": "funcao_0010",
+        "params": [],
+        "async": false,
+        "docstring": null
+      }
+    ],
+    "imports_locais": [],
+    "imports_externos": [],
+    "erro_sintaxe": null
+  },
+  "servicos\\estoque.py": {
+    "linguagem": "python",
+    "linhas": 4,
+    "classes": [],
+    "funcoes": [
+      {
+        "nome": "consultar_estoque",
+        "params": [],
+        "async": false,
+        "docstring": null
+      }
+    ],
+    "imports_locais": [],
+    "imports_externos": [
+      "banco"
+    ],
+    "erro_sintaxe": null
+  },
+  "servicos\\relatorios.py": {
+    "linguagem": "python",
+    "linhas": 4,
+    "classes": [],
+    "funcoes": [
+      {
+        "nome": "gerar_relatorio",
+        "params": [],
+        "async": false,
+        "docstring": null
+      }
+    ],
+    "imports_locais": [],
+    "imports_externos": [
+      "servicos"
+    ],
+    "erro_sintaxe": null
+  },
+  "servicos\\vendas.py": {
+    "linguagem": "python",
+    "linhas": 15,
+    "classes": [],
+    "funcoes": [
+      {
+        "nome": "registrar_venda",
+        "params": [
+          "produto",
+          "cliente"
+        ],
+        "async": false,
+        "docstring": null
+      },
+      {
+        "nome": "calcular_desconto",
+        "params": [
+          "valor"
+        ],
+        "async": false,
+        "docstring": null
+      },
+      {
+        "nome": "emitir_cupom",
+        "params": [],
+        "async": false,
+        "docstring": null
+      },
+      {
+        "nome": "gerar_historico",
+        "params": [],
+        "async": false,
+        "docstring": null
+      }
+    ],
+    "imports_locais": [],
+    "imports_externos": [
+      "banco",
+      "modelos"
+    ],
+    "erro_sintaxe": null
+  },
+  "util\\logger.py": {
+    "linguagem": "python",
+    "linhas": 2,
+    "classes": [],
+    "funcoes": [
+      {
+        "nome": "log",
+        "params": [
+          "msg"
+        ],
+        "async": false,
+        "docstring": null
+      }
+    ],
+    "imports_locais": [],
+    "imports_externos": [],
+    "erro_sintaxe": null
+  },
+  "util\\velho.py": {
+    "linguagem": "python",
+    "linhas": 5,
+    "classes": [],
+    "funcoes": [
+      {
+        "nome": "funcao_antiga",
+        "params": [],
+        "async": false,
+        "docstring": null
+      },
+      {
+        "nome": "backup_antigo",
+        "params": [],
+        "async": false,
+        "docstring": null
+      }
+    ],
+    "imports_locais": [],
+    "imports_externos": [],
+    "erro_sintaxe": null
+  }
+}

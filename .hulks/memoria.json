@@ -1,0 +1,25 @@
+{
+  "resumo": "",
+  "historico": [
+    {
+      "data": "11/06 20:08",
+      "tipo": "feito",
+      "texto": "Criados todos os arquivos necessários para o projeto SistemaLoja."
+    },
+    {
+      "data": "11/06 20:08",
+      "tipo": "pendente",
+      "texto": "Nenhuma pendência no momento."
+    },
+    {
+      "data": "11/06 21:03",
+      "tipo": "feito",
+      "texto": "Implementada a criação da tabela 'produtos' no banco de dados."
+    },
+    {
+      "data": "11/06 21:03",
+      "tipo": "pendente",
+      "texto": "Nenhuma pendência no momento."
+    }
+  ]
+}
